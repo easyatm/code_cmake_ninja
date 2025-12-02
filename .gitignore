@@ -1,0 +1,88 @@
+# Ignore CMake build artifacts
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+Makefile
+Testing/
+CTestTestfile.cmake
+
+# Ninja files
+*.ninja
+*.ninja_deps
+*.ninja_log
+
+# Visual Studio / Windows
+*.sln
+*.vcxproj*
+*.vcproj*
+*.vcxproj.user
+*.user
+*.suo
+*.ipch/
+*.pdb
+*.obj
+*.lib
+*.dll
+*.exe
+
+# Unix / object files
+*.o
+*.lo
+*.la
+*.a
+*.so
+*.dylib
+
+# Logs, temp and backup files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.orig
+
+# macOS
+.DS_Store
+
+# Windows thumbnail/cache
+Thumbs.db
+ehthumbs.db
+
+# IDEs
+.idea/
+*.iml
+
+# CLion / JetBrains
+.gradle/
+out/
+
+# CMake generated helper files
+*_wrap.cmake
+
+# Coverage
+coverage/
+*.gcda
+*.gcno
+*.gcov
+
+# Python
+venv/
+.venv/
+.env/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Archives and packages
+*.7z
+*.zip
+*.tar.gz
+
+# Misc
+.history
+.coverage
