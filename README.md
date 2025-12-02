@@ -14,28 +14,6 @@
 
 **快速构建（PowerShell / pwsh）**
 
-在仓库根目录下运行：
-
-```powershell
-# 在根目录执行：
-cmake -S . -B build -G Ninja
-cmake --build build
-```
-
-如果想启用仓库中的调试选项（CMakeLists 中的 `DEBUG_APP`），可以：
-
-```powershell
-cmake -S . -B build -G Ninja -DDEBUG_APP=ON
-cmake --build build
-```
-
-可执行文件将生成在 `build` 子目录（Windows 下为 `build\\cmake_ninja.exe`，类 Unix 为 `build/cmake_ninja`）。运行示例：
-
-```powershell
-# Windows
-.\\build\\cmake_ninja.exe
-
-<!-- 本文件由 AI 助手生成；请在使用前核对并根据项目需要修改。 -->
 
 # cmake_ninja — 使用 CMake Tools 的演示项目
 
